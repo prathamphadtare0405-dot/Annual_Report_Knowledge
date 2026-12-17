@@ -1,0 +1,11 @@
+# Versions tested during development (Python 3.12 on Windows). Python 3.11+ is supported.
+PyMuPDF>=1.24
+sentence-transformers>=3.0
+faiss-cpu>=1.8          # optional at runtime: a NumPy fallback is used if it cannot be imported
+numpy>=1.26
+openai>=1.50
+google-genai>=1.0
+anthropic>=0.40
+streamlit>=1.40
+python-dotenv>=1.0
+pytest>=8.0

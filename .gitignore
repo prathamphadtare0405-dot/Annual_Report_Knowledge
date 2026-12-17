@@ -1,0 +1,14 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.streamlit/secrets.toml
+*.faiss
+*.index
+data_cache/
+tmp/
+.idea/
+.vscode/
+sample_data/*.pdf
